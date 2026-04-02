@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>غاردنز | الخدمات الإضافية - دفتر نبات، مسابقة تصوير، استطلاعات، شات</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <div class="logo"><h1>🌱 غاردنز <span>| Gardenz</span></h1><p>لبستنة مبتدئين وهواة</p></div>
+            <div class="contact-buttons">
+                <a href="https://wa.me/962700000000" target="_blank" class="btn-wa">📱 واتساب</a>
+                <a href="mailto:info@gardenz.com" class="btn-email">✉️ بريد إلكتروني</a>
+            </div>
+        </div>
+    </header>
+    <nav>
+        <div class="container"><ul>
+            <li><a href="index.html">🏠 الرئيسية</a></li>
+            <li><a href="gardens.html">🌻 حدائق مفتوحة</a></li>
+            <li><a href="checklist.html">✅ قائمة التحقق</a></li>
+            <li><a href="greenhouse.html">🏠 نصائح البيوت البلاستيكية</a></li>
+            <li><a href="maintenance.html">🔧 نصائح الصيانة</a></li>
+            <li><a href="jobs.html">💼 وظائف</a></li>
+            <li><a href="services.html">🎁 خدمات إضافية</a></li>
+            <li><a href="boxes.html">📦 صناديقنا</a></li>
+            <li><a href="custom-boxes.html">🎀 صناديق مخصصة</a></li>
+            <li><a href="chatroom.html">💬 غرفة النقاش</a></li>
+            <li><a href="about.html">🌿 من نحن</a></li>
+            <li><a href="contact.html">📞 تواصل</a></li>
+        </ul></div>
+    </nav>
+    <main class="container">
+        <h1 class="page-title">🎁 خدمات إضافية</h1>
+        <p class="subtitle">خدمات حصرية لمجتمع غاردنز: دوّن ملاحظاتك، شارك في المسابقات، وصوّت لرأيك، واستشر خبراء البستنة مجاناً.</p>
+        
+        <!-- ========== 1. دفتر النبات ========== -->
+        <section style="margin-bottom: 60px;">
+            <h2 class="section-title">📓 دفتر النبات وملاحظات التقدم</h2>
+            <div style="background:#f8f5ef; padding:30px; border-radius:24px;">
+                <p style="margin-bottom:20px;">سجل تقدم نباتاتك، دوّن ملاحظات عن الري والتسميد والنمو. هذا الدفتر يحفظ في متصفحك ولا يضيع.</p>
+                <form id="journalForm">
+                    <label>🌿 اسم النبات *</label>
+                    <input type="text" id="plantName" placeholder="مثال: ريحان، طماطم، ورد جوري" required>
+                    <label>📂 نوع النبات</label>
+                    <select id="plantType"><option>نباتات داخلية</option><option>نباتات خارجية</option><option>خضروات</option><option>أزهار</option><option>أشجار مثمرة</option><option>أعشاب</option></select>
+                    <label>📝 ملاحظاتك</label>
+                    <textarea id="plantNotes" placeholder="مثال: سقيت اليوم، ظهرت أزهار جديدة، يحتاج تسميد..." rows="3"></textarea>
+                    <button type="submit" class="btn-primary">➕ أضف إلى دفتر النباتات</button>
+                </form>
+                <div id="journalEntries" style="margin-top:30px;"></div>
+            </div>
+        </section>
+        
+        <!-- ========== 2. مسابقة التصوير الفوتوغرافي ========== -->
+        <section style="margin-bottom: 60px;">
+            <h2 class="section-title">📸 مسابقة التصوير الفوتوغرافي</h2>
+            <div style="background:white; padding:30px; border-radius:24px; box-shadow:0 4px 12px rgba(0,0,0,0.05);">
+                <div style="background:#f8f5ef; padding:20px; border-radius:16px; margin-bottom:25px;">
+                    <p><strong>🏆 الجائزة الكبرى:</strong> صندوق Flourish مجاني لمدة 6 أشهر + نشر صورك على صفحات التواصل الاجتماعي + شهادة تقدير.</p>
+                    <p><strong>📅 آخر موعد للمشاركة:</strong> آخر يوم من كل شهر</p>
+                    <p><strong>📸 الموضوع الشهري:</strong> مارس - "جمال الربيع في حديقتي"</p>
+                </div>
+                <div id="dropZone" class="upload-area">📤 اسحب وأفلت صورك هنا أو انقر للرفع (حد أقصى 6 صور)</div>
+                <input type="file" id="photoUpload" multiple accept="image/*" style="display:none;">
+                <div id="uploadPreview" style="display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; justify-content:center;"></div>
+                <div class="text-center mt-3"><button class="btn-primary" onclick="alert('📸 تم إرسال صورك للمسابقة! حظاً موفقاً. سيتم إعلان الفائزين في 5 من كل شهر.')">إرسال للمسابقة</button></div>
+            </div>
+        </section>
+        
+        <!-- ========== 3. استطلاعات الرأي الموسمية ========== -->
+        <section style="margin-bottom: 60px;">
+            <h2 class="section-title">🗳️ استطلاعات الرأي الموسمية</h2>
+            <p class="subtitle">شارك برأيك وساعدنا في تحسين خدماتنا. صوتك مهم لمجتمع البستنة.</p>
+            <div class="grid-cards">
+                <div class="card"><div class="card-content"><h3>🍃 ما هي أكثر نبتة تفضل زراعتها؟</h3>
+                    <div><label><input type="radio" name="poll1" value="خضروات 🥬"> خضروات (طماطم، خيار، فلفل)</label></div>
+                    <div><label><input type="radio" name="poll1" value="أزهار 🌸"> أزهار (ورود، أقحوان، توليب)</label></div>
+                    <div><label><input type="radio" name="poll1" value="أعشاب 🌿"> أعشاب (نعناع، ريحان، زعتر)</label></div>
+                    <div><label><input type="radio" name="poll1" value="أشجار 🌳"> أشجار مثمرة</label></div>
+                    <button class="vote-btn btn-primary" data-poll="1" style="margin-top:20px;">🗳️ تصويت</button>
+                </div></div>
+                <div class="card"><div class="card-content"><h3>💧 ما هو التحدي الأكبر في البستنة؟</h3>
+                    <div><label><input type="radio" name="poll2" value="الري"> 💧 معرفة كمية الري المناسبة</label></div>
+                    <div><label><input type="radio" name="poll2" value="الآفات"> 🐛 مكافحة الآفات والأمراض</label></div>
+                    <div><label><input type="radio" name="poll2" value="التربة"> 🧪 تحسين جودة التربة</label></div>
+                    <div><label><input type="radio" name="poll2" value="وقت"> ⏰ قلة الوقت للعناية</label></div>
+                    <button class="vote-btn btn-primary" data-poll="2" style="margin-top:20px;">🗳️ تصويت</button>
+                </div></div>
+                <div class="card"><div class="card-content"><h3>🌞 متى تفضل البستنة؟</h3>
+                    <div><label><input type="radio" name="poll3" value="صباح"> ☀️ الصباح الباكر</label></div>
+                    <div><label><input type="radio" name="poll3" value="مساء"> 🌙 المساء قبل الغروب</label></div>
+                    <div><label><input type="radio" name="poll3" value="عطلة"> 📅 أيام العطل فقط</label></div>
+                    <button class="vote-btn btn-primary" data-poll="3" style="margin-top:20px;">🗳️ تصويت</button>
+                </div></div>
+            </div>
+        </section>
+        
+        <!-- ========== 4. محادثات تقديم المشورة (Chat) ========== -->
+        <section style="margin-bottom: 60px;">
+            <h2 class="section-title">💬 محادثات تقديم المشورة عبر الإنترنت</h2>
+            <div class="chat-box">
+                <p style="margin-bottom:15px;">لديك سؤال بستاني؟ اكتبه وسيتواصل معك مستشارنا المتخصص خلال 24 ساعة. الاستشارة مجانية لعملائنا.</p>
+                <form id="consultationForm">
+                    <label>👤 اسمك (اختياري)</label>
+                    <input type="text" id="consultationName" placeholder="مثال: أحمد">
+                    <label>💬 استشارتك *</label>
+                    <textarea id="consultationMessage" rows="4" placeholder="اكتب استشارتك البستانية هنا... (مثال: كيف أعتني بوردة جوري في الأصص؟)"></textarea>
+                    <button type="submit" class="btn-primary">📩 إرسال الاستشارة</button>
+                </form>
+                <div id="consultationStatus" style="margin-top:20px;"></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div><h4>🌱 غاردنز</h4><p>شغفنا البستنة، مهمتنا مساعدتك على النمو.</p></div>
+                <div><h4>روابط سريعة</h4><a href="gardens.html">حدائق مفتوحة</a><a href="boxes.html">صناديق الاشتراك</a></div>
+                <div><h4>تواصل</h4><a href="contact.html">اتصل بنا</a><a href="https://wa.me/962700000000">واتساب</a></div>
+            </div>
+            <div class="footer-bottom"><p>© 2025 غاردنز - جميع الحقوق محفوظة</p></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

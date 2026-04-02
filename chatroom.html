@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>غاردنز | غرفة النقاش - تواصل مع بستانيين آخرين</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <div class="logo"><h1>🌱 غاردنز <span>| Gardenz</span></h1><p>لبستنة مبتدئين وهواة</p></div>
+            <div class="contact-buttons">
+                <a href="https://wa.me/962700000000" target="_blank" class="btn-wa">📱 واتساب</a>
+                <a href="mailto:info@gardenz.com" class="btn-email">✉️ بريد إلكتروني</a>
+            </div>
+        </div>
+    </header>
+    <nav>
+        <div class="container"><ul>
+            <li><a href="index.html">🏠 الرئيسية</a></li>
+            <li><a href="gardens.html">🌻 حدائق مفتوحة</a></li>
+            <li><a href="checklist.html">✅ قائمة التحقق</a></li>
+            <li><a href="greenhouse.html">🏠 نصائح البيوت البلاستيكية</a></li>
+            <li><a href="maintenance.html">🔧 نصائح الصيانة</a></li>
+            <li><a href="jobs.html">💼 وظائف</a></li>
+            <li><a href="services.html">🎁 خدمات إضافية</a></li>
+            <li><a href="boxes.html">📦 صناديقنا</a></li>
+            <li><a href="custom-boxes.html">🎀 صناديق مخصصة</a></li>
+            <li><a href="chatroom.html">💬 غرفة النقاش</a></li>
+            <li><a href="about.html">🌿 من نحن</a></li>
+            <li><a href="contact.html">📞 تواصل</a></li>
+        </ul></div>
+    </nav>
+    <main class="container">
+        <h1 class="page-title">💬 غرفة النقاش - مجتمع البستانيين</h1>
+        <p class="subtitle">تواصل مع بستانيين آخرين، شارك تجاربك، اسأل واستشر مجتمع غاردنز المتنامي. غرفة النقاش متاحة لجميع الأعضاء.</p>
+        
+        <div id="chatRoom" class="chat-room-container">
+            <div class="chat-room-header">
+                <h3>🌱 غرفة نقاش البستانيين</h3>
+                <div class="flex" style="justify-content: space-between; align-items: center;">
+                    <p>📢 تبادل الخبرات والنصائح البستانية</p>
+                    <div class="chat-online-count">🟢 متصلون: <span id="onlineCount">1</span></div>
+                </div>
+                <p style="font-size:0.8rem; margin-top:8px;">👤 اسمك: <strong id="chatUsername">بستاني</strong></p>
+            </div>
+            
+            <div id="chatMsgsArea" class="chat-messages-area">
+                <div style="text-align:center; color:#5c6e5a; padding:40px;">💬 مرحباً بك في غرفة النقاش! شارك تجاربك البستانية مع الآخرين.</div>
+            </div>
+            
+            <div class="chat-input-area">
+                <input type="text" id="chatMsgInput" placeholder="اكتب رسالتك هنا... شارك نصائحك أو استفساراتك مع البستانيين الآخرين">
+                <button id="sendMsgBtn" class="btn-primary">📤 إرسال</button>
+            </div>
+        </div>
+        
+        <div class="tips-box mt-4">
+            <h3>📌 إرشادات غرفة النقاش</h3>
+            <p>✓ كن محترماً في حديثك مع الأعضاء الآخرين<br>✓ شارك نصائحك وتجاربك في البستنة<br>✓ يمكنك طرح أسئلة عن الزراعة والري والتسميد<br>✓ جميع الرسائل تحفظ محلياً في متصفحك<br>✓ يمكن تغيير اسمك في أي وقت بتحديث الصفحة</p>
+        </div>
+        
+        <div class="text-center mt-4">
+            <a href="services.html" class="btn-outline">🎁 الخدمات الإضافية</a>
+            <a href="contact.html" class="btn-primary" style="margin-right:15px;">📞 تواصل مع مستشار</a>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div><h4>🌱 غاردنز</h4><p>شغفنا البستنة، مهمتنا مساعدتك على النمو.</p></div>
+                <div><h4>روابط سريعة</h4><a href="gardens.html">حدائق مفتوحة</a><a href="boxes.html">صناديق الاشتراك</a><a href="chatroom.html">غرفة النقاش</a></div>
+                <div><h4>تواصل</h4><a href="contact.html">اتصل بنا</a><a href="https://wa.me/962700000000">واتساب</a></div>
+            </div>
+            <div class="footer-bottom"><p>© 2025 غاردنز - جميع الحقوق محفوظة</p></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
